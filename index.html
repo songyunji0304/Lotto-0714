@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21242e">
+  <title>LUCKY 30 | 로또 추첨기</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="machine" aria-labelledby="page-title">
+    <header class="masthead">
+      <div class="status-light"><span></span> RANDOM SYSTEM ONLINE</div>
+      <div class="mini-copy">1–30 NUMBER DRAWING CONSOLE / KOREA</div>
+    </header>
+
+    <nav class="command-bar" aria-label="주 메뉴">
+      <a class="logo" href="#">LUCKY<span>30</span></a>
+      <div class="nav-labels" aria-hidden="true"><span>DRAW</span><span>RESULT</span><span>HISTORY</span></div>
+      <button class="utility-button" id="resetButton" type="button">RESET</button>
+    </nav>
+    <div class="subnav">
+      <span>AUTO LOTTERY SYSTEM</span><span>NO DUPLICATES</span><span>RANGE 01–30</span>
+    </div>
+
+    <section class="hero plate">
+      <div class="circuit" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO THE DRAW ZONE</p>
+        <h1 id="page-title">LUCKY<br><span>NUMBER</span></h1>
+        <p>행운의 숫자 7개를 한 번에 만나보세요.</p>
+      </div>
+      <div class="drum-art" aria-hidden="true">
+        <div class="drum-ring ring-one"></div><div class="drum-ring ring-two"></div>
+        <div class="drum-core">30</div>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <section class="draw-panel plate" aria-labelledby="draw-heading">
+        <div class="section-title"><span class="grid-mark">▦</span><h2 id="draw-heading">TODAY'S LUCKY NUMBERS</h2><span id="drawCount">READY</span></div>
+        <div class="result-stage" aria-live="polite" aria-atomic="true">
+          <p class="result-label">MAIN NUMBERS / 메인 번호</p>
+          <div class="balls" id="mainBalls">
+            <span class="ball empty">?</span><span class="ball empty">?</span><span class="ball empty">?</span>
+            <span class="ball empty">?</span><span class="ball empty">?</span><span class="ball empty">?</span>
+          </div>
+          <div class="bonus-row">
+            <span class="plus" aria-hidden="true">+</span>
+            <div><p class="result-label">BONUS / 보너스</p><span class="ball bonus empty" id="bonusBall">?</span></div>
+          </div>
+        </div>
+        <button class="draw-button" id="drawButton" type="button"><span>▶</span><strong>번호 추첨하기</strong><small>PRESS TO DRAW</small></button>
+      </section>
+
+      <aside class="side-panel">
+        <section class="info-box plate">
+          <div class="info-tab">SYSTEM INFO</div>
+          <h2>HOW IT WORKS</h2>
+          <p>1부터 30까지의 숫자 중 중복 없이 메인 번호 6개와 보너스 번호 1개를 무작위로 추출합니다.</p>
+          <dl><div><dt>MAIN</dt><dd>6 BALLS</dd></div><div><dt>BONUS</dt><dd>1 BALL</dd></div><div><dt>RANGE</dt><dd>01–30</dd></div></dl>
+        </section>
+        <section class="history plate" aria-labelledby="history-heading">
+          <div class="section-title"><span class="grid-mark">▦</span><h2 id="history-heading">RECENT DRAWS</h2></div>
+          <div id="historyList" class="history-list"><p class="empty-history">아직 추첨 기록이 없습니다.</p></div>
+        </section>
+      </aside>
+    </div>
+
+    <footer><strong>LUCKY 30 RANDOM SYSTEM</strong><span>FOR ENTERTAINMENT ONLY · © 2026</span><b>RNG<br>VERIFIED</b></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
